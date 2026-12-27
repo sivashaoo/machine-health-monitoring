@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="970" viewBox="0 0 1300 970"><title>Machine Health ESP32 connections</title><rect width="1300" height="970" fill="#f1f6fa"/>
+<text x="45" y="46" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#087b70" text-anchor="start" font-weight="700">SIVASAHOO   /   MACHINE HEALTH MONITOR</text>
+<text x="44" y="102" font-family="DejaVu Sans, Arial, sans-serif" font-size="38" fill="#143249" text-anchor="start" font-weight="700">ESP32 wiring guide</text>
+<text x="1250" y="96" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#40586b" text-anchor="end" font-weight="400">3.3 V logic   •   All grounds common</text>
+<rect x="493" y="152" width="314" height="668" rx="16" fill="#13334a" stroke="#afc6cf"/>
+<text x="650" y="196" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" fill="white" text-anchor="middle" font-weight="700">ESP32 DevKit</text>
+<rect x="40" y="152" width="307" height="177" rx="16" fill="white" stroke="#afc6cf"/>
+<text x="56" y="186" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" fill="#143249" text-anchor="start" font-weight="700">MPU6050 • I²C</text>
+<text x="56" y="228" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#143249" text-anchor="start" font-weight="400">SDA</text>
+<text x="513" y="228" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="white" text-anchor="start" font-weight="400">GPIO21</text>
+<path d="M347 222h146" fill="none" stroke="#087b70" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="56" y="274" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#143249" text-anchor="start" font-weight="400">SCL</text>
+<text x="513" y="274" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="white" text-anchor="start" font-weight="400">GPIO22</text>
+<path d="M347 268h146" fill="none" stroke="#087b70" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="40" y="376" width="307" height="131" rx="16" fill="white" stroke="#afc6cf"/>
+<text x="56" y="410" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" fill="#143249" text-anchor="start" font-weight="700">DHT22</text>
+<text x="56" y="452" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#143249" text-anchor="start" font-weight="400">DATA</text>
+<text x="513" y="452" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="white" text-anchor="start" font-weight="400">GPIO15</text>
+<path d="M347 446h146" fill="none" stroke="#087b70" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="395" cy="446" r="5" fill="#18344d"/>
+<path d="M395 446v-10l-8-5 16-8-16-8 16-8-16-8 8-6v-16" fill="none" stroke="#40586b" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="395" y="369" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#c3452b" text-anchor="middle" font-weight="400">3V3</text>
+<text x="413" y="426" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#143249" text-anchor="start" font-weight="400">10 kΩ</text>
+<rect x="40" y="552" width="307" height="223" rx="16" fill="white" stroke="#afc6cf"/>
+<text x="56" y="586" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" fill="#143249" text-anchor="start" font-weight="700">Encoder + button</text>
+<text x="56" y="628" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#143249" text-anchor="start" font-weight="400">CLK  /  pulse input</text>
+<text x="513" y="628" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="white" text-anchor="start" font-weight="400">GPIO32</text>
+<path d="M347 622h146" fill="none" stroke="#087b70" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="56" y="674" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#143249" text-anchor="start" font-weight="400">SW  /  press to ground</text>
+<text x="513" y="674" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="white" text-anchor="start" font-weight="400">GPIO25</text>
+<path d="M347 668h146" fill="none" stroke="#087b70" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="56" y="720" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#143249" text-anchor="start" font-weight="400">DT  /  leave open</text>
+<text x="513" y="720" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="white" text-anchor="start" font-weight="400">Unused</text>
+<rect x="953" y="152" width="307" height="361" rx="16" fill="white" stroke="#afc6cf"/>
+<text x="969" y="186" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" fill="#143249" text-anchor="start" font-weight="700">ILI9341 • SPI</text>
+<text x="969" y="228" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#143249" text-anchor="start" font-weight="400">SCK</text>
+<text x="787" y="228" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="white" text-anchor="end" font-weight="400">GPIO18</text>
+<path d="M807 222h146" fill="none" stroke="#087b70" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="969" y="274" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#143249" text-anchor="start" font-weight="400">MOSI  /  SDI</text>
+<text x="787" y="274" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="white" text-anchor="end" font-weight="400">GPIO23</text>
+<path d="M807 268h146" fill="none" stroke="#087b70" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="969" y="320" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#143249" text-anchor="start" font-weight="400">MISO  /  SDO (optional)</text>
+<text x="787" y="320" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="white" text-anchor="end" font-weight="400">GPIO19</text>
+<path d="M807 314h146" fill="none" stroke="#087b70" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="969" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#143249" text-anchor="start" font-weight="400">CS</text>
+<text x="787" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="white" text-anchor="end" font-weight="400">GPIO5</text>
+<path d="M807 360h146" fill="none" stroke="#087b70" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="969" y="412" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#143249" text-anchor="start" font-weight="400">DC</text>
+<text x="787" y="412" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="white" text-anchor="end" font-weight="400">GPIO2</text>
+<path d="M807 406h146" fill="none" stroke="#087b70" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="969" y="458" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#143249" text-anchor="start" font-weight="400">RESET</text>
+<text x="787" y="458" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="white" text-anchor="end" font-weight="400">GPIO4</text>
+<path d="M807 452h146" fill="none" stroke="#087b70" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="953" y="552" width="307" height="177" rx="16" fill="white" stroke="#afc6cf"/>
+<text x="969" y="586" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" fill="#143249" text-anchor="start" font-weight="700">Local alarms</text>
+<text x="969" y="628" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#143249" text-anchor="start" font-weight="400">LED anode → LED → GND</text>
+<text x="787" y="628" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="white" text-anchor="end" font-weight="400">GPIO27</text>
+<text x="969" y="674" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#143249" text-anchor="start" font-weight="400">Active buzzer SIG</text>
+<text x="787" y="674" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="white" text-anchor="end" font-weight="400">GPIO14</text>
+<path d="M807 668h146" fill="none" stroke="#087b70" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M807 622H851 M913 622H953" fill="none" stroke="#087b70" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M851 622 l6 -9 10 18 10 -18 10 18 10 -18 10 18 6 -9" fill="none" stroke="#40586b" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="881" y="599" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#143249" text-anchor="middle" font-weight="400">330 Ω</text>
+<circle cx="848" cy="668" r="5" fill="#18344d"/>
+<path d="M848 668v11l-8 5 16 8-16 8 16 8-16 8 8 6v8m-12 0h24m-18 6h12" fill="none" stroke="#40586b" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="869" y="714" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#143249" text-anchor="start" font-weight="400">10 kΩ</text>
+<text x="848" y="758" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#143249" text-anchor="middle" font-weight="400">GND</text>
+<text x="46" y="877" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#143249" text-anchor="start" font-weight="700">Use 3.3 V compatible modules. Connect each VCC to 3V3 and each GND to ESP32 GND. Check the supply current budget.</text>
+<text x="46" y="920" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#143249" text-anchor="start" font-weight="400">Follow the pinout guide for TFT backlight power, sensor pull-ups and the active-HIGH buzzer module.</text>
+</svg>
