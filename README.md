@@ -6,6 +6,23 @@ Track vibration, ambient temperature, humidity and rotational speed on an ILI934
 
 ![Machine health monitor wiring](hardware/circuit-diagram.svg)
 
+## Components Required
+
+| Quantity | Component | Purpose |
+| --- | --- | --- |
+| 1 | Classic ESP32 DevKit | Controller |
+| 1 | MPU6050 breakout (3.3 V compatible) | Acceleration measurement |
+| 1 | DHT22 | Ambient temperature and humidity |
+| 1 | Rotary encoder with push switch | Hand-operated speed input and buzzer mute |
+| 1 | ILI9341 SPI TFT breakout (3.3 V logic, rated backlight supply) | Local dashboard |
+| 1 | LED and 330 Ω resistor | Status indicator |
+| 1 | Active-HIGH 3.3 V buzzer module with driver | Local alert |
+| 1 | 10 kΩ resistor | Buzzer input pull-down |
+| 1, if absent | 10 kΩ resistor | DHT22 data pull-up |
+| 2, if absent | I²C pull-up resistors suitable for 3.3 V bus | SDA/SCL pull-ups |
+| 1 | USB cable / suitable USB power supply | Board power and programming |
+| As needed | Breadboard and jumper wires | Low-voltage bench connections |
+
 ## Getting started
 
 1. Wire a classic ESP32 DevKit using the diagram and pin guide. Begin with the MPU6050 resting on a stable surface and a hand-operated encoder.
